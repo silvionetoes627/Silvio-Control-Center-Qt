@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Silvio Control Center Qt
+GenericName=Central de Controle
+Comment=Central de Controle do SilvioLinux
+Comment[pt_BR]=Central de Controle do SilvioLinux
+Exec=silvio-control-center-qt.py
+Icon=/usr/share/icons/hicolor/256x256/apps/icon.png
+Terminal=false
+Categories=Settings;System;Qt;
+Keywords=silvio;linux;control;center;settings;configuracoes;
+StartupNotify=true
